@@ -6,11 +6,15 @@ import random
 import time
 
 # Coffee ingredients
-SIZES = ["Tiny", "Small", "Medium", "Large", "Bucket-sized"]
-TYPES = ["espresso", "latte", "cappuccino", "mocha", "americano", "macchiato"]
-MILKS = ["oat", "almond", "soy", "regular", "coconut", "cashew"]
-EXTRAS = ["extra foam", "no foam", "double shot", "triple shot", "caramel drizzle", 
-          "chocolate sprinkles", "cinnamon", "vanilla syrup", "hazelnut syrup"]
+SIZES = ["Tiny", "Small", "Medium", "Large", "Bucket-sized", "Mega", "Venti", "Trenta"]
+TYPES = ["espresso", "latte", "cappuccino", "mocha", "americano", "macchiato", 
+         "flat white", "cortado", "affogato", "cold brew", "nitro cold brew", 
+         "frappuccino", "turkish coffee", "irish coffee", "vietnamese coffee"]
+MILKS = ["oat", "almond", "soy", "regular", "coconut", "cashew", "hemp", "rice", "lactose-free"]
+EXTRAS = ["extra foam", "no foam", "double shot", "triple shot", "quad shot", "caramel drizzle", 
+          "chocolate sprinkles", "cinnamon", "vanilla syrup", "hazelnut syrup", "pumpkin spice",
+          "whipped cream", "extra whipped cream", "chocolate sauce", "caramel sauce",
+          "honey", "agave", "brown sugar", "sea salt", "lavender", "cardamom"]
 TEMPERATURES = ["iced", "hot", "extra hot", "lukewarm", "room temperature"]
 CUSTOMER_MOODS = ["cheerful", "grumpy", "confused", "in a hurry", "extremely specific"]
 
@@ -33,7 +37,7 @@ def run_shop():
     
     order_count = 0
     
-    while order_count < 5:
+    while order_count < 10:
         input("Press Enter for next customer... ")
         order_count += 1
         
